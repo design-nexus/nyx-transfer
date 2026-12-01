@@ -26,5 +26,5 @@ jobs:
           name: nyxos
       - name: Build and test the package
         run: |
-          nix build --print-build-logs "github:nyxos-project/nyx-packages#nyx-transfer" \
+          nix build --print-build-logs "github:design-nexus/nyx-packages#nyx-transfer" \
             --override-input nyx-transfer "path:$GITHUB_WORKSPACE"
